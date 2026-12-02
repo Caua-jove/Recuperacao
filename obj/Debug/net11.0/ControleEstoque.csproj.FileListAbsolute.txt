@@ -1,0 +1,17 @@
+C:\Users\Pc\Documents\TrabalhoCarlos\ControleEstoque\bin\Debug\net11.0\ControleEstoque.exe
+C:\Users\Pc\Documents\TrabalhoCarlos\ControleEstoque\bin\Debug\net11.0\ControleEstoque.deps.json
+C:\Users\Pc\Documents\TrabalhoCarlos\ControleEstoque\bin\Debug\net11.0\ControleEstoque.runtimeconfig.json
+C:\Users\Pc\Documents\TrabalhoCarlos\ControleEstoque\bin\Debug\net11.0\ControleEstoque.runtimeconfig.dev.json
+C:\Users\Pc\Documents\TrabalhoCarlos\ControleEstoque\bin\Debug\net11.0\ControleEstoque.dll
+C:\Users\Pc\Documents\TrabalhoCarlos\ControleEstoque\bin\Debug\net11.0\ControleEstoque.pdb
+C:\Users\Pc\Documents\TrabalhoCarlos\ControleEstoque\obj\Debug\net11.0\ControleEstoque.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc\Documents\TrabalhoCarlos\ControleEstoque\obj\Debug\net11.0\ControleEstoque.AssemblyInfoInputs.cache
+C:\Users\Pc\Documents\TrabalhoCarlos\ControleEstoque\obj\Debug\net11.0\ControleEstoque.AssemblyInfo.cs
+C:\Users\Pc\Documents\TrabalhoCarlos\ControleEstoque\obj\Debug\net11.0\ControleEstoque.csproj.CoreCompileInputs.cache
+C:\Users\Pc\Documents\TrabalhoCarlos\ControleEstoque\obj\Debug\net11.0\ControleEstoque.sourcelink.json
+C:\Users\Pc\Documents\TrabalhoCarlos\ControleEstoque\obj\Debug\net11.0\ControleEstoque.dll
+C:\Users\Pc\Documents\TrabalhoCarlos\ControleEstoque\obj\Debug\net11.0\refint\ControleEstoque.dll
+C:\Users\Pc\Documents\TrabalhoCarlos\ControleEstoque\obj\Debug\net11.0\ControleEstoque.pdb
+C:\Users\Pc\Documents\TrabalhoCarlos\ControleEstoque\obj\Debug\net11.0\ControleEstoque.genruntimeconfig.cache
+C:\Users\Pc\Documents\TrabalhoCarlos\ControleEstoque\obj\Debug\net11.0\ref\ControleEstoque.dll
+C:\Users\Pc\Documents\TrabalhoCarlos\ControleEstoque\obj\Debug\net11.0\Controle.DC1A0F87.Up2Date
